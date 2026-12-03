@@ -1,33 +1,1570 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>iAwards | Trofeos Inteligentes & Experiencias NFC</title>
-    <meta name="description" content="Reconocimiento B2B sostenible y conectado. Trofeos con materiales eco, fabricación digital y experiencia auditiva NFC." />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://iawards.es/" />
-    <meta property="og:title" content="iAwards | Trofeos Inteligentes & Experiencias NFC" />
-    <meta property="og:description" content="Reconocimiento B2B sostenible y conectado. La evolución del trofeo mediante materiales eco y tecnología NFC." />
-    <meta property="og:image" content="https://iawards.es/thumbnail.jpg" />
-    <meta property="og:image:secure_url" content="https://iawards.es/thumbnail.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="iAwards - Trofeos Inteligentes" />
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>iAwards — Trofeos Conectados &amp; Plataforma iAwards Live</title>
+  <meta name="description" content="Trofeos diseñados a medida con NFC, luz LED por radio directa y pantalla interactiva, controlados en tiempo real desde la plataforma iAwards Live. Un trofeo que se vive, no que se guarda.">
+  <meta property="og:title" content="iAwards — Trofeos Conectados &amp; iAwards Live">
+  <meta property="og:description" content="NFC, luz LED por radio directa sin WiFi y pantalla interactiva. Controla cada entrega en directo desde iAwards Live.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iawards.es/">
+  <meta property="og:image" content="https://iawards.es/assets/img/trophies/waykup-light.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://iawards.es/assets/img/trophies/waykup-light.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ccircle cx='18' cy='18' r='6' fill='%23FF4D00'/%3E%3Ctext x='14' y='50' font-family='sans-serif' font-weight='800' font-size='30' fill='%23F4F0E8'%3EiA%3C/text%3E%3C/svg%3E">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://iawards.es/" />
-    <meta property="twitter:title" content="iAwards | Trofeos Inteligentes & Experiencias NFC" />
-    <meta property="twitter:description" content="Reconocimiento B2B sostenible y conectado. La evolución del trofeo mediante materiales eco y tecnología NFC." />
-    <meta property="twitter:image" content="https://iawards.es/thumbnail.jpg" />
-    <script type="module" crossorigin src="/assets/index-CVZWn3nM.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-X-ftAw6v.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+  <!-- Resource Hints for Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Preload LCP Hero Visual -->
+  <link rel="preload" as="image" href="assets/img/trophies/waykup-light.webp" fetchpriority="high" type="image/webp">
+
+  <link rel="stylesheet" href="styles/tokens.css?v=3">
+  <link rel="stylesheet" href="styles/main.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Minimal Floating Top Bar (Vero-inspired adaptive chrome) -->
+  <header class="site-header" id="site-header" data-header-theme="dark">
+    <button
+      type="button"
+      class="chrome-btn chrome-btn--menu"
+      id="open-menu-btn"
+      aria-haspopup="dialog"
+      aria-controls="nav-drawer"
+      aria-expanded="false"
+    >
+      <span class="chrome-btn__dot" aria-hidden="true"></span>
+      <span class="btn-roll" data-label="MENÚ"><span>MENÚ</span></span>
+    </button>
+
+    <a href="#inicio" class="site-header__brand" id="header-brand" aria-label="iAwards — Volver al inicio">
+      <span class="brand-lockup">
+        <span class="brand-lockup__main">IAWARDS</span>
+        <span class="brand-lockup__sub">by <span class="brand-lockup__badge">ARTESALASER</span></span>
+      </span>
+    </a>
+
+    <div class="site-header__actions">
+      <a href="#plataforma" class="chrome-btn chrome-btn--ghost hide-mobile">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="btn-roll" data-label="iAwards Live"><span>iAwards Live</span></span>
+      </a>
+      <a href="#demo" class="chrome-btn chrome-btn--cta">
+        <span class="btn-roll" data-label="Solicita una DEMO"><span>Solicita una <em>DEMO</em></span></span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Navigation Drawer (Native Modal Dialog) -->
+  <dialog id="nav-drawer" class="nav-drawer" closedby="any" aria-labelledby="nav-drawer-title">
+    <div class="nav-drawer__inner">
+      <div class="nav-drawer__top">
+        <span id="nav-drawer-title" class="mono-eyebrow">NAVEGACIÓN · IAWARDS 2026</span>
+        <button type="button" class="chrome-btn chrome-btn--light" id="close-menu-btn" autofocus>
+          <span>CERRAR ✕</span>
+        </button>
+      </div>
+
+      <div class="nav-drawer__body">
+        <nav aria-label="Navegación principal">
+          <ol class="nav-drawer__list">
+            <li><a href="#inicio" class="nav-drawer__link"><span class="nav-roman">I.</span><span>INICIO</span></a></li>
+            <li><a href="#film" class="nav-drawer__link"><span class="nav-roman">II.</span><span>EL FILM &amp; MANIFIESTO</span></a></li>
+            <li><a href="#plataforma" class="nav-drawer__link"><span class="nav-roman">III.</span><span>PLATAFORMA <em>iAwards Live</em></span></a></li>
+            <li><a href="#niveles" class="nav-drawer__link"><span class="nav-roman">IV.</span><span>LOS 4 NIVELES</span></a></li>
+            <li><a href="#pro-screen" class="nav-drawer__link"><span class="nav-roman">V.</span><span>PRO SCREEN</span></a></li>
+            <li><a href="#galeria" class="nav-drawer__link"><span class="nav-roman">VI.</span><span>TRABAJOS REALES</span></a></li>
+            <li><a href="#proceso" class="nav-drawer__link"><span class="nav-roman">VII.</span><span>PROCESO &amp; FAQ</span></a></li>
+            <li><a href="#demo" class="nav-drawer__link nav-drawer__link--accent"><span class="nav-roman">VIII.</span><span>SOLICITAR DEMO EN VIVO</span></a></li>
+          </ol>
+        </nav>
+
+        <aside class="nav-drawer__meta">
+          <div class="nav-drawer__contact">
+            <span class="mono-eyebrow">CONTACTO DIRECTO</span>
+            <a href="mailto:creamos@iawards.es" class="nav-drawer__contact-link">creamos@iawards.es</a>
+            <a href="tel:+34690639712" class="nav-drawer__contact-link">+34 690 639 712</a>
+            <a href="https://wa.me/34690639712?text=Hola%20iAwards%2C%20quiero%20ver%20una%20demo%20de%20trofeos%20conectados" target="_blank" rel="noopener noreferrer" class="nav-drawer__contact-link nav-drawer__contact-link--wa">WhatsApp Directo ↗</a>
+          </div>
+          <div class="nav-drawer__specs">
+            <span class="mono-eyebrow">ECOSISTEMA CONECTADO</span>
+            <p>Trofeos a medida con chip NFC, luz LED controlada por radio directa (0% dependencia WiFi) y pantalla a color interactiva, dirigidos en tiempo real desde <strong>iAwards Live</strong>.</p>
+          </div>
+          <div class="nav-drawer__legal">
+            <button type="button" class="text-link-btn" data-open-dialog="privacy-dialog">Privacidad y Cookies</button>
+            <button type="button" class="text-link-btn" data-open-dialog="legal-dialog">Aviso Legal</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="nav-drawer__watermark" aria-hidden="true">IAWARDS</div>
+    </div>
+  </dialog>
+
+  <main id="contenido-principal">
+    <!-- ================================================================
+         00 · CINEMATIC FULL-BLEED HERO (OBSIDIAN STAGE)
+    ================================================================ -->
+    <section id="inicio" class="hero" data-theme="dark">
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__ambient-glow" id="hero-glow"></div>
+        <div class="hero__grid-lines"></div>
+      </div>
+
+      <div class="hero__topbar-meta container">
+        <span class="mono-eyebrow">Nº 01 — EDICIÓN 2026</span>
+        <span class="mono-eyebrow hero__meta-center">NFC · LUZ LED · PANTALLA — CONTROLADOS DESDE <span class="text-accent">iAWARDS LIVE</span></span>
+        <span class="mono-eyebrow">IAWARDS.ES</span>
+      </div>
+
+      <div class="hero__stage container">
+        <div class="hero__copy">
+          <div class="hero__eyebrow-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>PLATAFORMA EN DIRECTO + HARDWARE A MEDIDA</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__title-serif"><em>Trofeos</em></span>
+            <span class="hero__title-condensed">CONECTADOS</span>
+          </h1>
+
+          <p class="hero__lead">
+            Un trofeo tradicional se entrega, se fotografía y acaba en una estantería.
+            En <strong>iAwards</strong> diseñamos cada pieza desde cero y la conectamos a
+            <strong>iAwards Live</strong>: reacciona con luz en tu gala por radio directa y sigue contando la historia del premio con un toque NFC.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#plataforma" class="btn btn--primary">
+              <span>Explorar iAwards Live</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#film" class="btn btn--outline" id="hero-watch-film">
+              <span class="play-triangle" aria-hidden="true">▶</span>
+              <span>Ver el film (01:15)</span>
+            </a>
+          </div>
+
+          <div class="hero__mini-levels" aria-label="Niveles de trofeo disponibles">
+            <a href="#niveles" class="mini-level">
+              <span class="mini-level__kicker">CLÁSICO</span>
+              <span class="mini-level__name">Estándar</span>
+            </a>
+            <a href="#niveles" class="mini-level">
+              <span class="mini-level__kicker">NIVEL I</span>
+              <span class="mini-level__name">Connect</span>
+            </a>
+            <a href="#niveles" class="mini-level is-featured">
+              <span class="mini-level__kicker">NIVEL II</span>
+              <span class="mini-level__name">Light</span>
+            </a>
+            <a href="#pro-screen" class="mini-level">
+              <span class="mini-level__kicker">NIVEL III</span>
+              <span class="mini-level__name"><em>Pro Screen</em></span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__visual">
+          <div class="hero__trophy-frame">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/img/trophies/waykup-light-640.webp 640w, assets/img/trophies/waykup-light.webp 1200w"
+                sizes="(max-width: 900px) 92vw, 44vw"
+              >
+              <img
+                src="assets/img/trophies/waykup-light.jpg"
+                alt="Trofeo conectado WAYKUP Nivel II Light con iluminación LED RGBW en directo y chip NFC en la base, controlado desde iAwards Live"
+                width="1200"
+                height="1490"
+                fetchpriority="high"
+                loading="eager"
+                class="hero__trophy-img"
+              >
+            </picture>
+            <!-- Subtle broadcast telemetry overlay -->
+            <div class="trophy-hud trophy-hud--top" aria-hidden="true">
+              <span class="live-dot"></span>
+              <span>WAYKUP · NIVEL II LIGHT</span>
+            </div>
+            <div class="trophy-hud trophy-hud--bottom" aria-hidden="true">
+              <span>RADIO DIRECTA · 0% WIFI</span>
+              <span>NFC ACTIVO</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+
+      <!-- Broadcast Ticker with WCAG 2.2.2 Pause/Play Control -->
+      <div class="ticker" aria-label="Características clave del sistema iAwards">
+        <div class="ticker__viewport">
+          <div class="ticker__track" id="hero-ticker-track">
+            <span>RADIO DIRECTA SIN DEPENDENCIA DEL WIFI DEL LOCAL</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span>SINCRONIZADO AL MILISEGUNDO CON LA PANTALLA DE SALA</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span>CHIP NFC SIN APPS NI REGISTROS</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span>4 NIVELES DE TROFEO · 1 PLATAFORMA PARA TODOS</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span>FABRICACIÓN A MEDIDA DESDE 1 UNIDAD</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <!-- Duplicate for seamless loop -->
+            <span aria-hidden="true">RADIO DIRECTA SIN DEPENDENCIA DEL WIFI DEL LOCAL</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span aria-hidden="true">SINCRONIZADO AL MILISEGUNDO CON LA PANTALLA DE SALA</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span aria-hidden="true">CHIP NFC SIN APPS NI REGISTROS</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span aria-hidden="true">4 NIVELES DE TROFEO · 1 PLATAFORMA PARA TODOS</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+            <span aria-hidden="true">FABRICACIÓN A MEDIDA DESDE 1 UNIDAD</span>
+            <span class="ticker__sep" aria-hidden="true">◆</span>
+          </div>
+        </div>
+        <button type="button" class="ticker__pause" id="ticker-toggle-btn">Pausar cinta</button>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         01 · MANIFIESTO, FÓRMULA & FILM HORIZONTAL (OBSIDIAN STAGE)
+    ================================================================ -->
+    <section id="film" class="section section--dark film-section" data-theme="dark">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-eyebrow">01 — EN UN VISTAZO · EL FILM</span>
+          <h2 class="display-serif">
+            Un trofeo que se <em>vive</em>,<br>no que se guarda.
+          </h2>
+          <p class="section-lead">
+            Tres piezas integradas en un único premio: diseño industrial exclusivo con tu marca, electrónica invisible integrada y la plataforma <strong>iAwards Live</strong> que dirige el directo.
+          </p>
+        </div>
+
+        <!-- Formula Strip (Dossier Page 02) -->
+        <div class="formula-grid reveal-up" role="list" aria-label="Fórmula del trofeo conectado">
+          <article class="formula-card" role="listitem">
+            <span class="formula-card__tag">[ A ]</span>
+            <h3 class="formula-card__title">Diseño a medida</h3>
+            <p class="formula-card__desc">Tu marca convertida en una escultura única desde cero.</p>
+          </article>
+          <span class="formula-op" aria-hidden="true">+</span>
+          <article class="formula-card" role="listitem">
+            <span class="formula-card__tag">[ B ]</span>
+            <h3 class="formula-card__title">Tecnología integrada</h3>
+            <p class="formula-card__desc">Chip NFC pasivo, luz LED por radio directa y pantalla a color.</p>
+          </article>
+          <span class="formula-op" aria-hidden="true">+</span>
+          <article class="formula-card" role="listitem">
+            <span class="formula-card__tag">[ C ]</span>
+            <h3 class="formula-card__title">Plataforma iAwards Live</h3>
+            <p class="formula-card__desc">Mesa de control web en directo, sin instalar software.</p>
+          </article>
+          <span class="formula-op" aria-hidden="true">=</span>
+          <article class="formula-card formula-card--result" role="listitem">
+            <span class="formula-card__tag">[ RESULTADO ]</span>
+            <h3 class="formula-card__title">Trofeo conectado</h3>
+            <p class="formula-card__desc">Un momento en el escenario que se recuerda todo el año.</p>
+          </article>
+        </div>
+
+        <!-- Embedded Horizontal 1920x1080 Film Showcase -->
+        <div class="cinema-stage reveal-up">
+          <div class="cinema-stage__bar">
+            <span class="mono-eyebrow">● FILM OFICIAL · TROFEOS CONECTADOS</span>
+            <span class="mono-eyebrow">1920 × 1080 · 01:15 · AUDIO ESTÉREO</span>
+          </div>
+
+          <div class="cinema-player" id="cinema-player">
+            <video
+              id="promo-video"
+              class="cinema-player__video"
+              width="1920"
+              height="1080"
+              poster="assets/video/poster.webp"
+              preload="metadata"
+              playsinline
+              controls
+              aria-label="Vídeo de presentación de iAwards Trofeos Conectados e iAwards Live"
+            >
+              <source src="assets/video/iawards-trofeos-conectados.mp4" type="video/mp4">
+              Tu navegador no soporta la reproducción de vídeo HTML5.
+            </video>
+
+            <button
+              type="button"
+              class="cinema-player__overlay"
+              id="cinema-play-overlay"
+              aria-label="Reproducir el vídeo oficial de iAwards Trofeos Conectados"
+            >
+              <span class="cinema-play-btn">
+                <span class="cinema-play-btn__icon" aria-hidden="true">▶</span>
+                <span class="cinema-play-btn__text">
+                  <strong>REPRODUCIR EL FILM</strong>
+                  <span>Descubre iAwards Live en 75 segundos</span>
+                </span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Quick Jump Chapters for the Horizontal Video -->
+          <div class="cinema-chapters" role="group" aria-label="Capítulos del vídeo">
+            <button type="button" class="chapter-btn" data-seek="0">
+              <span class="chapter-btn__time">00:00</span>
+              <span class="chapter-btn__label">El problema de la estantería</span>
+            </button>
+            <button type="button" class="chapter-btn" data-seek="14">
+              <span class="chapter-btn__time">00:14</span>
+              <span class="chapter-btn__label">Tres piezas, un solo premio</span>
+            </button>
+            <button type="button" class="chapter-btn" data-seek="31">
+              <span class="chapter-btn__time">00:31</span>
+              <span class="chapter-btn__label">Los 4 niveles de trofeo</span>
+            </button>
+            <button type="button" class="chapter-btn" data-seek="44">
+              <span class="chapter-btn__time">00:44</span>
+              <span class="chapter-btn__label">Un clic en directo por radio</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Monumental Numbers Strip (Dossier Page 02) -->
+        <dl class="metrics-strip reveal-up">
+          <div class="metric-item">
+            <dt>niveles de trofeo</dt>
+            <dd>4</dd>
+          </div>
+          <div class="metric-item">
+            <dt>plataforma para todos</dt>
+            <dd>1</dd>
+          </div>
+          <div class="metric-item">
+            <dt>dependencia del WiFi del local</dt>
+            <dd>0</dd>
+          </div>
+          <div class="metric-item">
+            <dt>formas: cada pieza desde cero</dt>
+            <dd>∞</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02 · VERO-INSPIRED SPLIT-SCREEN CHOREOGRAPHY
+         "De PIEZA, a DIRECTO, a RECUERDO." (3 Actos visibles + Split)
+    ================================================================ -->
+    <section id="experiencia" class="split-showcase" data-theme="dark" aria-labelledby="split-heading">
+      <div class="split-showcase__inner">
+        <div class="split-showcase__head container">
+          <span class="mono-eyebrow">02 — CICLO DE VIDA DEL PREMIO</span>
+          <h2 id="split-heading" class="display-serif">
+            Tres actos, <em>cero</em> fricción.
+          </h2>
+        </div>
+
+        <!-- 3-Act Visual Triptych (Always visible: Antes, Durante, Después) -->
+        <div class="container">
+          <div class="acts-triptych" role="tablist" aria-label="Resumen visual de los tres actos">
+            <button type="button" role="tab" id="act-card-0" aria-selected="true" aria-controls="panel-antes" class="act-card is-active" data-phase="0">
+              <div class="act-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/cruz-roja-connect-640.webp 640w, assets/img/trophies/cruz-roja-connect.webp 1200w" sizes="(max-width: 860px) 92vw, 30vw">
+                  <img src="assets/img/trophies/cruz-roja-connect.jpg" alt="Antes: trofeo diseñado a medida con chip NFC en la base" width="1200" height="1490">
+                </picture>
+                <span class="act-card__badge">01 · ANTES</span>
+              </div>
+              <div class="act-card__body">
+                <h3>Se diseña</h3>
+                <p>La pieza con tu marca desde cero; categorías y nominados listos en iAwards Live.</p>
+              </div>
+            </button>
+
+            <button type="button" role="tab" id="act-card-1" aria-selected="false" aria-controls="panel-durante" class="act-card" data-phase="1">
+              <div class="act-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/waykup-light-640.webp 640w, assets/img/trophies/waykup-light.webp 1200w" sizes="(max-width: 860px) 92vw, 30vw">
+                  <img src="assets/img/trophies/waykup-light.jpg" alt="Durante: trofeo WAYKUP encendido en directo por radio" width="1200" height="1490">
+                </picture>
+                <span class="act-card__badge act-card__badge--accent">02 · DURANTE</span>
+              </div>
+              <div class="act-card__body">
+                <h3>Se <em>enciende</em></h3>
+                <p>El trofeo del ganador reacciona con luz en el escenario a la vez que la pantalla de sala.</p>
+              </div>
+            </button>
+
+            <button type="button" role="tab" id="act-card-2" aria-selected="false" aria-controls="panel-despues" class="act-card" data-phase="2">
+              <div class="act-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/pro-screen-torsion-640.webp 640w, assets/img/trophies/pro-screen-torsion.webp 1200w" sizes="(max-width: 860px) 92vw, 30vw">
+                  <img src="assets/img/trophies/pro-screen-torsion.jpg" alt="Después: trofeo Pro Screen 3D con pantalla circular 2.1 pulgadas y NFC" width="1200" height="1490">
+                </picture>
+                <span class="act-card__badge">03 · DESPUÉS</span>
+              </div>
+              <div class="act-card__body">
+                <h3>Se revive</h3>
+                <p>Un toque NFC abre en el móvil la ficha del ganador, el vídeo y las felicitaciones.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="split-stage">
+          <!-- Left vertical diamond indicators (Vero Studio signature!) -->
+          <div class="split-diamonds" aria-label="Selector rápido de acto">
+            <button type="button" id="tab-antes" aria-pressed="true" class="diamond-btn is-active" data-phase="0">
+              <span class="diamond-shape" aria-hidden="true">◆</span>
+              <span class="diamond-label">01 · Antes</span>
+            </button>
+            <button type="button" id="tab-durante" aria-pressed="false" class="diamond-btn" data-phase="1">
+              <span class="diamond-shape" aria-hidden="true">◆</span>
+              <span class="diamond-label">02 · Durante</span>
+            </button>
+            <button type="button" id="tab-despues" aria-pressed="false" class="diamond-btn" data-phase="2">
+              <span class="diamond-shape" aria-hidden="true">◆</span>
+              <span class="diamond-label">03 · Después</span>
+            </button>
+          </div>
+
+          <!-- Split Panels -->
+          <div class="split-panels">
+            <!-- PHASE 0: ANTES -->
+            <div class="split-panel is-active" id="panel-antes" role="tabpanel" aria-labelledby="act-card-0" data-phase-panel="0">
+              <div class="split-panel__half split-panel__half--warm">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/cruz-roja-connect-640.webp 640w, assets/img/trophies/cruz-roja-connect.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw">
+                  <img src="assets/img/trophies/cruz-roja-connect.jpg" alt="Trofeo Cruz Roja Premios Humanidad con chip NFC en la base" width="1200" height="1490">
+                </picture>
+                <span class="split-tag">OBJETO FÍSICO · DISEÑO A MEDIDA</span>
+              </div>
+              <div class="split-panel__half split-panel__half--tech">
+                <div class="split-panel__content">
+                  <span class="mono-eyebrow text-accent">ANTES DEL EVENTO · SE DISEÑA</span>
+                  <h3 class="display-serif">La pieza con tu marca. Los ganadores, en <em>un clic</em>.</h3>
+                  <p>
+                    Modelamos tu trofeo en 3D desde el boceto y fabricamos cada pieza con tecnología integrada. Mientras tanto, tu equipo carga candidatos, fotos y categorías en <strong>iAwards Live</strong> y asigna cada chip NFC con URL permanente.
+                  </p>
+                  <div class="split-mini-screen">
+                    <picture>
+                      <source type="image/webp" srcset="assets/img/platform/trofeos-nfc.webp">
+                      <img src="assets/img/platform/trofeos-nfc.jpg" alt="Asignación de trofeos y chips NFC permanentes en iAwards Live" width="1400" height="792">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PHASE 1: DURANTE -->
+            <div class="split-panel" id="panel-durante" role="tabpanel" aria-labelledby="act-card-1" data-phase-panel="1" hidden>
+              <div class="split-panel__half split-panel__half--warm">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/waykup-light-640.webp 640w, assets/img/trophies/waykup-light.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw">
+                  <img src="assets/img/trophies/waykup-light.jpg" alt="Trofeo WAYKUP encendido en directo durante la gala" width="1200" height="1490">
+                </picture>
+                <span class="split-tag">EN ESCENARIO · RADIO DIRECTA 2.4GHz</span>
+              </div>
+              <div class="split-panel__half split-panel__half--tech">
+                <div class="split-panel__content">
+                  <span class="mono-eyebrow text-accent">DURANTE LA GALA · SE ENCIENDE</span>
+                  <h3 class="display-serif">Solo el trofeo del ganador <em>cobra luz</em>.</h3>
+                  <p>
+                    Desde la mesa de control, la organización dispara el premio. La orden viaja por <strong>radio directa dedicada</strong> —cero dependencia del WiFi congestionado del recinto— encendiendo únicamente el trofeo ganador en sincronía exacta con la pantalla gigante de la sala.
+                  </p>
+                  <div class="split-mini-screen">
+                    <picture>
+                      <source type="image/webp" srcset="assets/img/platform/mesa-control.webp">
+                      <img src="assets/img/platform/mesa-control.jpg" alt="Mesa de control Evento en Directo de iAwards Live" width="1400" height="792">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PHASE 2: DESPUÉS -->
+            <div class="split-panel" id="panel-despues" role="tabpanel" aria-labelledby="act-card-2" data-phase-panel="2" hidden>
+              <div class="split-panel__half split-panel__half--warm">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/trophies/pro-screen-torsion-640.webp 640w, assets/img/trophies/pro-screen-torsion.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw">
+                  <img src="assets/img/trophies/pro-screen-torsion.jpg" alt="Trofeo Pro Screen con pantalla circular de 2.1 pulgadas, impresión 3D paramétrica y base de madera con NFC" width="1200" height="1490">
+                </picture>
+                <span class="split-tag">POST-EVENTO · TOQUE NFC SIN APPS</span>
+              </div>
+              <div class="split-panel__half split-panel__half--tech">
+                <div class="split-panel__content">
+                  <span class="mono-eyebrow text-accent">DESPUÉS DEL EVENTO · SE REVIVE</span>
+                  <h3 class="display-serif">Un toque con el móvil y el premio <em>sigue vivo</em>.</h3>
+                  <p>
+                    Cuando el galardón llega a la oficina del ganador, cualquier persona acerca su smartphone: sin instalar apps se abre la cápsula oficial con ficha del premiado, vídeo del momento de la entrega, muro de felicitaciones del equipo y espacio de marca y patrocinadores.
+                  </p>
+                  <div class="split-mini-screen">
+                    <picture>
+                      <source type="image/webp" srcset="assets/img/platform/ficha-candidato.webp">
+                      <img src="assets/img/platform/ficha-candidato.jpg" alt="Ficha digital del ganador en iAwards Live con foto, categoría y proyecto" width="722" height="612">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vero-inspired Bottom Phrase Ribbon -->
+          <div class="split-ribbon" aria-hidden="true">
+            <button type="button" class="split-ribbon__phrase is-active" data-phase="0"><em>De</em> PIEZA,</button>
+            <button type="button" class="split-ribbon__phrase" data-phase="1"><em>a</em> DIRECTO,</button>
+            <button type="button" class="split-ribbon__phrase" data-phase="2"><em>a</em> RECUERDO.</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03 · CENTERPIECE: PLATAFORMA iAWARDS LIVE (PRODUCCIÓN REAL)
+    ================================================================ -->
+    <section id="plataforma" class="section section--dark platform-section" data-theme="dark">
+      <div class="container">
+        <div class="platform-head reveal-up">
+          <div>
+            <span class="mono-eyebrow text-accent">03 — LA PLATAFORMA · iAWARDS LIVE</span>
+            <h2 class="display-serif">
+              La mesa de control,<br><em>por dentro.</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Desde un navegador y sin instalar nada, tu organización ve el estado de cada trofeo y de la pantalla de sala, y dispara cada entrega en el segundo exacto por <strong>radio directa dedicada</strong>.
+          </p>
+        </div>
+
+        <!-- 3-Step Signal Flow (Dossier Page 04) -->
+        <div class="signal-flow reveal-up" role="list" aria-label="Flujo de señal en directo de iAwards Live">
+          <article class="signal-step" role="listitem">
+            <span class="mono-eyebrow text-accent">PASO 01</span>
+            <h3>Mesa de control</h3>
+            <p>La organización elige al ganador con un clic desde el navegador de realización.</p>
+          </article>
+          <span class="signal-arrow" aria-hidden="true">→</span>
+          <article class="signal-step" role="listitem">
+            <span class="mono-eyebrow text-accent">PASO 02</span>
+            <h3>iAwards Live</h3>
+            <p>La plataforma envía la orden al instante por <strong>radio directa</strong>, sin pasar por el WiFi del local.</p>
+          </article>
+          <span class="signal-arrow" aria-hidden="true">→</span>
+          <article class="signal-step signal-step--accent" role="listitem">
+            <span class="mono-eyebrow">PASO 03</span>
+            <h3>Trofeo + pantalla</h3>
+            <p>Solo el trofeo del ganador se enciende, sincronizado a la vez que la pantalla gigante de la sala.</p>
+          </article>
+        </div>
+
+        <!-- Telemetry Guarantees Bar -->
+        <div class="guarantee-bar reveal-up" aria-label="Garantías técnicas de iAwards Live">
+          <div class="guarantee-pill is-accent">SIN DEPENDER DEL WIFI DEL LOCAL</div>
+          <div class="guarantee-pill">SINCRONIZADO CON LA PANTALLA DE SALA</div>
+          <div class="guarantee-pill">BATERÍA Y ESTADO EN EL PANEL</div>
+          <div class="guarantee-pill">PROTECCIÓN CONTRA DUPLICADOS</div>
+        </div>
+
+        <!-- Hero Real Mesa de Control Screenshot + 6 Callouts (Dossier Page 05) -->
+        <div class="real-screens reveal-up">
+          <div class="real-screens__header">
+            <div>
+              <span class="mono-eyebrow">CAPTURAS REALES · PANEL DE REALIZACIÓN</span>
+              <h3 class="real-screens__title">Control total del directo desde <em>un navegador.</em></h3>
+            </div>
+            <div class="real-screens__nav" role="tablist" aria-label="Pantallas reales de iAwards Live">
+              <button type="button" role="tab" aria-selected="true" class="real-tab is-active" data-screen="mesa-control">01 · Evento en directo</button>
+              <button type="button" role="tab" aria-selected="false" class="real-tab" data-screen="candidatos">02 · Candidatos</button>
+              <button type="button" role="tab" aria-selected="false" class="real-tab" data-screen="trofeos-nfc">03 · Trofeos y NFC</button>
+              <button type="button" role="tab" aria-selected="false" class="real-tab" data-screen="pantalla-sala">04 · Pantalla de sala</button>
+            </div>
+          </div>
+
+          <figure class="real-screens__frame real-screens__frame--wide">
+            <div class="platform-browser-bar" aria-hidden="true">
+              <div class="platform-browser-dots"><span></span><span></span><span></span></div>
+              <span class="platform-browser-url" id="real-screen-url">tu-evento.iawards.es / evento-en-directo</span>
+              <span class="platform-browser-pill"><span class="live-dot"></span>CAPTURA REAL DE PRODUCCIÓN</span>
+            </div>
+            <picture id="real-screen-picture">
+              <source type="image/webp" srcset="assets/img/platform/mesa-control.webp" id="real-screen-webp">
+              <img src="assets/img/platform/mesa-control.jpg" alt="Captura real de la mesa de control Evento en Directo de iAwards Live" width="1400" height="792" id="real-screen-img">
+            </picture>
+            <figcaption class="real-screens__caption" id="real-screen-caption">
+              <strong>Evento en directo:</strong> indicadores en vivo (trofeos, ganadores, pantallas y activaciones), interruptor de <em>Modo Gala</em>, conexión con la pantalla de sala, lanzamiento manual como Plan B y protección contra duplicados.
+            </figcaption>
+          </figure>
+
+          <!-- 6 Real Control Desk Capabilities (Dossier Page 05) -->
+          <div class="desk-callouts">
+            <div class="desk-callout"><span>A</span><p><strong>Tres secciones:</strong> evento en directo, candidatos y trofeos NFC.</p></div>
+            <div class="desk-callout"><span>1</span><p><strong>Indicadores en vivo:</strong> trofeos, ganadores, pantallas y activaciones.</p></div>
+            <div class="desk-callout"><span>2</span><p><strong>Modo evento:</strong> un interruptor deja el escenario preparado.</p></div>
+            <div class="desk-callout"><span>3</span><p><strong>Pantalla de sala:</strong> se conecta, se abre o se reinicia desde aquí.</p></div>
+            <div class="desk-callout"><span>4</span><p><strong>Lanzamiento manual:</strong> el Plan B para disparar cualquier entrega.</p></div>
+            <div class="desk-callout"><span>5</span><p><strong>Protección de duplicados:</strong> un premio nunca se dispara dos veces.</p></div>
+          </div>
+        </div>
+
+        <!-- 4 Visual Preparation Steps Grid (Dossier Page 06 — ALL 4 IMAGES ALWAYS VISIBLE!) -->
+        <div class="prep-grid-block reveal-up">
+          <div class="prep-grid-block__head">
+            <span class="mono-eyebrow text-accent">PREPARACIÓN DE LA GALA · CAPTURAS REALES</span>
+            <h3 class="display-serif">Así se prepara un evento en <em>cuatro pasos.</em></h3>
+          </div>
+
+          <ol class="prep-visual-grid">
+            <li class="prep-card">
+              <div class="prep-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/platform/candidatos.webp">
+                  <img src="assets/img/platform/candidatos.jpg" alt="Paso 01: Gestión de candidatos en iAwards Live" width="1400" height="792">
+                </picture>
+              </div>
+              <div class="prep-card__body">
+                <span class="prep-card__num">01</span>
+                <div>
+                  <h4>Crea los candidatos</h4>
+                  <p>Foto, proyecto, categoría y descripción de cada nominado listos para sala y NFC.</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="prep-card">
+              <div class="prep-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/platform/trofeos-nfc.webp">
+                  <img src="assets/img/platform/trofeos-nfc.jpg" alt="Paso 02: Asignación de trofeos y URL permanente NFC en iAwards Live" width="1400" height="792">
+                </picture>
+              </div>
+              <div class="prep-card__body">
+                <span class="prep-card__num">02</span>
+                <div>
+                  <h4>Asigna cada trofeo</h4>
+                  <p>El chip NFC tiene una dirección fija permanente: solo eliges quién gana.</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="prep-card">
+              <div class="prep-card__media prep-card__media--code" aria-label="Ilustración de enlace de pantalla de sala con clave A7 K2 9P">
+                <div class="pairing-visual">
+                  <span class="pairing-visual__label">PANTALLA DE SALA · CLAVE</span>
+                  <div class="pairing-visual__row">
+                    <div class="pairing-visual__input">A 7 · K 2 · 9 P</div>
+                    <div class="pairing-visual__btn" aria-hidden="true">→</div>
+                  </div>
+                  <span class="pairing-visual__status"><span class="live-dot"></span> PANTALLA CONECTADA</span>
+                </div>
+              </div>
+              <div class="prep-card__body">
+                <span class="prep-card__num">03</span>
+                <div>
+                  <h4>Conecta la pantalla</h4>
+                  <p>Cualquier ordenador o proyector del recinto se enlaza al instante con una clave.</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="prep-card">
+              <div class="prep-card__media">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/platform/pantalla-sala.webp">
+                  <img src="assets/img/platform/pantalla-sala.jpg" alt="Paso 04: Pantalla de sala iAwards Live lista para lanzar en directo" width="1400" height="780">
+                </picture>
+              </div>
+              <div class="prep-card__body">
+                <span class="prep-card__num">04</span>
+                <div>
+                  <h4>Lanza en directo</h4>
+                  <p>El trofeo o la mesa activan la presentación del ganador y su iluminación al unísono.</p>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Post-Event NFC Editorial Strip (Dossier Page 04) -->
+        <div class="nfc-editorial reveal-up">
+          <div class="nfc-editorial__intro">
+            <span class="mono-eyebrow text-accent">DESPUÉS DEL EVENTO · EXPERIENCIA NFC SIN APPS</span>
+            <h3 class="display-serif">Un toque con el móvil y el premio <em>cobra vida.</em></h3>
+            <p>Sin baterías ni aplicaciones. Cada trofeo conectado mantiene activa su cápsula web oficial para el ganador, su equipo y los patrocinadores de tu evento.</p>
+          </div>
+          <ol class="nfc-editorial__list">
+            <li><span>01</span><div><strong>Ficha del ganador</strong><p>Nombre, categoría, fotografía oficial y veredicto del jurado.</p></div></li>
+            <li><span>02</span><div><strong>Vídeo del momento de la entrega</strong><p>Revive el instante exacto en el escenario desde cualquier smartphone.</p></div></li>
+            <li><span>03</span><div><strong>Muro de felicitaciones del equipo</strong><p>Mensajes de compañeros, jurado y asistentes integrados en el premio.</p></div></li>
+            <li><span>04</span><div><strong>Espacio de marca y patrocinadores</strong><p>Presencia permanente y enlaces medibles para los sponsors del certamen.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04 · LOS 4 NIVELES DE TROFEO (WARM LIMESTONE GALLERY #F4F0E8)
+    ================================================================ -->
+    <section id="niveles" class="section section--light levels-section" data-theme="light">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="mono-eyebrow">04 — LA GAMA · DOSSIER 2026</span>
+            <h2 class="display-serif">
+              Cuatro niveles,<br><em>una</em> plataforma.
+            </h2>
+          </div>
+          <p class="section-lead">
+            Desde una pieza escultórica sin electrónica hasta un trofeo con pantalla interactiva a color. Todos se diseñan desde cero con la identidad de tu evento y comparten el mismo ecosistema <strong>iAwards Live</strong>.
+          </p>
+        </div>
+
+        <div class="levels-grid reveal-up">
+          <!-- CLÁSICO: ESTÁNDAR -->
+          <article class="level-card">
+            <div class="level-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/campobase-escalada-640.webp 640w, assets/img/trophies/campobase-escalada.webp 1200w" sizes="(max-width: 768px) 92vw, 24vw">
+                <img src="assets/img/trophies/campobase-escalada.jpg" alt="Trofeo Nivel Estándar Campobase Escalada en madera, aluminio y volumen 3D" width="1200" height="1490" loading="lazy">
+              </picture>
+            </div>
+            <div class="level-card__body">
+              <span class="level-card__kicker">CLÁSICO</span>
+              <h3 class="level-card__title">Estándar</h3>
+              <p class="level-card__desc">Diseño industrial a medida en biomateriales, madera y aluminio. Sin electrónica.</p>
+              <ul class="level-card__features">
+                <li>Diseño 3D personalizado</li>
+                <li>Materiales sostenibles y nobles</li>
+                <li>Desde 1 unidad bajo demanda</li>
+              </ul>
+              <button type="button" class="level-card__cta" data-select-level="Estándar">
+                Configurar Estándar →
+              </button>
+            </div>
+          </article>
+
+          <!-- NIVEL I: CONNECT -->
+          <article class="level-card">
+            <div class="level-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/cruz-roja-connect-640.webp 640w, assets/img/trophies/cruz-roja-connect.webp 1200w" sizes="(max-width: 768px) 92vw, 24vw">
+                <img src="assets/img/trophies/cruz-roja-connect.jpg" alt="Trofeo Nivel I Connect Cruz Roja con chip NFC integrado en la base" width="1200" height="1490" loading="lazy">
+              </picture>
+            </div>
+            <div class="level-card__body">
+              <span class="level-card__kicker">NIVEL I</span>
+              <h3 class="level-card__title">Connect</h3>
+              <p class="level-card__desc">Chip NFC invisible en la base: un toque abre la ficha del ganador, vídeo y muro en el móvil.</p>
+              <ul class="level-card__features">
+                <li>Todo lo de Estándar</li>
+                <li>Chip NFC pasivo sin baterías ni apps</li>
+                <li>Plataforma iAwards Live incluida</li>
+              </ul>
+              <button type="button" class="level-card__cta" data-select-level="Connect">
+                Configurar Connect →
+              </button>
+            </div>
+          </article>
+
+          <!-- NIVEL II: LIGHT -->
+          <article class="level-card level-card--featured">
+            <div class="level-card__badge">ESTRELLA EN GALAS</div>
+            <div class="level-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/waykup-light-640.webp 640w, assets/img/trophies/waykup-light.webp 1200w" sizes="(max-width: 768px) 92vw, 24vw">
+                <img src="assets/img/trophies/waykup-light.jpg" alt="Trofeo Nivel II Light WAYKUP con luz LED RGBW y NFC" width="1200" height="1490" loading="lazy">
+              </picture>
+            </div>
+            <div class="level-card__body">
+              <span class="level-card__kicker">NIVEL II</span>
+              <h3 class="level-card__title">Light</h3>
+              <p class="level-card__desc">Luz LED + NFC por radio directa. Solo el trofeo ganador se ilumina en directo con la sala.</p>
+              <ul class="level-card__features">
+                <li>Todo lo de Connect</li>
+                <li>Luz LED en directo por radio (0 WiFi)</li>
+                <li>Sincronía total con pantalla de sala</li>
+              </ul>
+              <button type="button" class="level-card__cta" data-select-level="Light">
+                Configurar Light →
+              </button>
+            </div>
+          </article>
+
+          <!-- NIVEL III: PRO SCREEN -->
+          <article class="level-card level-card--pro">
+            <div class="level-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/pro-screen-torsion-640.webp 640w, assets/img/trophies/pro-screen-torsion.webp 1200w" sizes="(max-width: 768px) 92vw, 24vw">
+                <img src="assets/img/trophies/pro-screen-torsion.jpg" alt="Trofeo Nivel III Pro Screen en impresión 3D paramétrica con pantalla táctil circular de 2.1 pulgadas, luz LED y NFC" width="1200" height="1490" loading="lazy">
+              </picture>
+            </div>
+            <div class="level-card__body">
+              <span class="level-card__kicker">NIVEL III</span>
+              <h3 class="level-card__title"><em>Pro Screen</em></h3>
+              <p class="level-card__desc">Pantalla táctil circular 2.1" integrada en arquitectura 3D + halo LED + NFC. Estándar o custom.</p>
+              <ul class="level-card__features">
+                <li>Todo lo de Light</li>
+                <li>Esfera táctil IPS 2.1" a color (480×480)</li>
+                <li>Diseño 3D escultórico sin cables</li>
+              </ul>
+              <button type="button" class="level-card__cta" data-select-level="Pro Screen">
+                Configurar Pro Screen →
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Comparison Matrix (Dossier Page 03) -->
+        <div class="matrix-wrap reveal-up" tabindex="0" aria-label="Tabla comparativa de los cuatro niveles de trofeo">
+          <table class="matrix-table">
+            <caption class="visually-hidden">Comparativa de prestaciones entre Estándar, Connect, Light y Pro Screen</caption>
+            <thead>
+              <tr>
+                <th scope="col">INCLUYE</th>
+                <th scope="col">ESTÁNDAR</th>
+                <th scope="col">CONNECT</th>
+                <th scope="col">LIGHT</th>
+                <th scope="col" class="is-accent">PRO SCREEN</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Diseño personalizado desde cero</th>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Chip NFC + ficha digital del ganador</th>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Plataforma iAwards Live (mesa + pantalla)</th>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Luz LED en directo por radio (sin WiFi)</th>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Pantalla a color interactiva integrada</th>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-no" aria-label="No incluido">—</span></td>
+                <td><span class="dot-yes" aria-label="Incluido">●</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05 · PRO SCREEN SPOTLIGHT (CIRCULAR 2.1" + IMPRESIÓN 3D — 4 ARQUITECTURAS)
+    ================================================================ -->
+    <section id="pro-screen" class="section section--dark proscreen-section" data-theme="dark">
+      <div class="container">
+        <div class="proscreen-diptych">
+          <div class="proscreen-diptych__left">
+            <figure class="proscreen-visual">
+              <picture id="proscreen-picture">
+                <source type="image/webp" srcset="assets/img/trophies/pro-screen-torsion-640.webp 640w, assets/img/trophies/pro-screen-torsion.webp 1200w" sizes="(max-width: 900px) 92vw, 44vw" id="proscreen-webp">
+                <img src="assets/img/trophies/pro-screen-torsion.jpg" alt="Pro Screen — Torsión Paramétrica con pantalla circular táctil de 2.1 pulgadas e impresión 3D" width="1200" height="1490" loading="lazy" id="proscreen-img">
+              </picture>
+              <figcaption class="mono-eyebrow" id="proscreen-caption">ARQUITECTURA 01 — TORSIÓN PARAMÉTRICA · IMPRESIÓN 3D + ROBLE + PANTALLA CIRCULAR 2.1"</figcaption>
+            </figure>
+
+            <!-- 4 Approved 3D-Printed Circular-Screen Architectures Switcher -->
+            <div class="proscreen-switcher" role="tablist" aria-label="Explorar arquitecturas 3D de Pro Screen">
+              <button type="button" role="tab" aria-selected="true" class="proscreen-thumb is-active" data-proscreen="torsion">
+                <img src="assets/img/trophies/pro-screen-torsion-640.webp" alt="Torsión Paramétrica" width="160" height="198" loading="lazy">
+                <span>01 · Torsión 3D</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="proscreen-thumb" data-proscreen="eclipse">
+                <img src="assets/img/trophies/pro-screen-eclipse-640.webp" alt="Eclipse Ring" width="160" height="198" loading="lazy">
+                <span>02 · Eclipse Ring</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="proscreen-thumb" data-proscreen="monolito">
+                <img src="assets/img/trophies/pro-screen-monolito-640.webp" alt="Monolito Orbital" width="160" height="198" loading="lazy">
+                <span>03 · Monolito</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="proscreen-thumb" data-proscreen="cronografo">
+                <img src="assets/img/trophies/pro-screen-cronografo-640.webp" alt="Cronógrafo Industrial" width="160" height="198" loading="lazy">
+                <span>04 · Cronógrafo</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="proscreen-diptych__right reveal-up">
+            <span class="mono-eyebrow text-accent">05 — NIVEL III · HARDWARE CIRCULAR 2.1" + IMPRESIÓN 3D</span>
+            <h2 class="display-serif">
+              <em>Pro Screen:</em> esfera interactiva en <em>escultura 3D.</em>
+            </h2>
+            <p class="section-lead">
+              Lejos de un móvil pegado a una base: integramos una <strong>pantalla táctil circular IPS de 2.1" (480×480)</strong> con electrónica ESP32-S3 dentro de arquitecturas diseñadas específicamente para fabricación aditiva en 3D. Muestra al ganador en directo, animaciones de marca y mensajes durante la gala y todo el año en el escritorio.
+            </p>
+
+            <dl class="specs-list">
+              <div class="specs-list__row">
+                <dt>ESFERA 2.1"</dt>
+                <dd>Pantalla circular táctil IPS a color (480×480) con interfaz a medida para cada evento</dd>
+              </div>
+              <div class="specs-list__row">
+                <dt>HALO LED</dt>
+                <dd>Aro lumínico perimetral controlado por radio directa desde iAwards Live</dd>
+              </div>
+              <div class="specs-list__row">
+                <dt>IMPRESIÓN 3D</dt>
+                <dd>Cuerpo en PLA biodegradable, polímeros técnicos y maderas nobles diseñado desde cero</dd>
+              </div>
+              <div class="specs-list__row">
+                <dt>NFC</dt>
+                <dd>Ficha completa del ganador, vídeo de la entrega y patrocinadores al acercar el móvil</dd>
+              </div>
+              <div class="specs-list__row">
+                <dt>BATERÍA</dt>
+                <dd>Electrónica embebida sin cables durante toda la gala y carga USB-C para escritorio</dd>
+              </div>
+            </dl>
+
+            <div class="proscreen-options">
+              <article class="proscreen-opt">
+                <span class="mono-eyebrow text-accent">OPCIÓN A</span>
+                <h3>Arquitectura base</h3>
+                <p>Elige entre nuestras 4 geometrías Pro Screen (Torsión, Eclipse, Monolito o Cronógrafo) personalizadas con tu marca.</p>
+              </article>
+              <article class="proscreen-opt">
+                <span class="mono-eyebrow text-accent">OPCIÓN B</span>
+                <h3>Modelo <em>custom</em></h3>
+                <p>Creamos una escultura 3D exclusiva desde el boceto integrando la pantalla circular 2.1" y el halo LED.</p>
+              </article>
+            </div>
+
+            <button type="button" class="btn btn--primary" data-select-level="Pro Screen">
+              <span>Solicitar propuesta Pro Screen</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06 · GALERÍA DE TRABAJOS REALES (OBSIDIAN STAGE + LIGHTBOX)
+    ================================================================ -->
+    <section id="galeria" class="section section--dark gallery-section" data-theme="dark">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="mono-eyebrow">06 — TRABAJOS REALES · PRODUCCIÓN PROPIA</span>
+            <h2 class="display-serif">
+              Trofeos que <em>ya</em> se han entregado.
+            </h2>
+          </div>
+
+          <div class="gallery-filters" role="group" aria-label="Filtrar trabajos reales por nivel">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Todos (8)</button>
+            <button type="button" class="filter-btn" data-filter="light" aria-pressed="false">Light</button>
+            <button type="button" class="filter-btn" data-filter="connect" aria-pressed="false">Connect</button>
+            <button type="button" class="filter-btn" data-filter="estandar" aria-pressed="false">Estándar</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <article class="work-card" data-category="light">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/waykup-light.webp"
+              data-work-title="WAYKUP · Murcia Startup Region"
+              data-work-level="NIVEL II · LIGHT"
+              data-work-desc="Trofeo insignia conectado a iAwards Live con iluminación LED RGBW direccionable controlada por radio directa (sin WiFi), chip NFC en la base e impresión UV multicapa para la gala de startups más invertibles."
+              data-work-specs="LED RGBW · Radio directa 2.4GHz · Chip NFC · Fabricación digital + UV"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/waykup-light-640.webp 640w, assets/img/trophies/waykup-light.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/waykup-light.jpg" alt="Trofeo WAYKUP Murcia Startup Region Nivel II Light" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Gala de startups · WAYKUP</h3>
+                  <p>Luz LED y NFC conectados a iAwards Live.</p>
+                </div>
+                <span class="work-tag work-tag--accent">LIGHT</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="connect">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/cruz-roja-connect.webp"
+              data-work-title="Cruz Roja · Premios Humanidad Zamora"
+              data-work-level="NIVEL I · CONNECT"
+              data-work-desc="Escultura orgánica de corazón en rojo institucional sobre peana arquitectónica blanca con chip NFC visible en la base para abrir la cápsula digital de homenaje y felicitaciones."
+              data-work-specs="Chip NFC pasivo · Biomaterial PLA acabado seda · Impresión UV"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/cruz-roja-connect-640.webp 640w, assets/img/trophies/cruz-roja-connect.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/cruz-roja-connect.jpg" alt="Trofeo Cruz Roja Premios Humanidad Zamora con NFC" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Premios Humanidad · Cruz Roja</h3>
+                  <p>Escultura 3D a medida con chip NFC en la base.</p>
+                </div>
+                <span class="work-tag work-tag--accent">CONNECT</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="light">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/pool-duo.webp"
+              data-work-title="Copa de España Absoluta Pool · Dúo"
+              data-work-level="NIVEL II · LIGHT"
+              data-work-desc="Pareja de trofeos Campeón (oro) y Subcampeón (plata) encapsulados en cubo arquitectónico con iluminación interior integrada y chip NFC lateral para resultados oficiales."
+              data-work-specs="Luz interior LED · Chip NFC lateral · Figura 3D metalizada · Metacrilato"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/pool-duo-640.webp 640w, assets/img/trophies/pool-duo.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/pool-duo.jpg" alt="Pareja de trofeos iluminados Copa de España Absoluta Pool" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Copa de España Pool · Dúo</h3>
+                  <p>Cubos iluminados Campeón y Subcampeón con NFC.</p>
+                </div>
+                <span class="work-tag work-tag--accent">LIGHT</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="estandar">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/lesa-60.webp"
+              data-work-title="LESA · 60 Aniversario (1966/2026)"
+              data-work-level="CLÁSICO · ESTÁNDAR"
+              data-work-desc="Pieza conmemorativa corporativa combinando madera natural fresada, logotipo metálico en relieve, carcasa blanca mate y tipografía volumétrica 3D bicolor."
+              data-work-specs="Madera natural · Aluminio cepillado · Relieve 3D · Grabado láser"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/lesa-60-640.webp 640w, assets/img/trophies/lesa-60.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/lesa-60.jpg" alt="Trofeo conmemorativo LESA 60 años en madera y volumen 3D" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Aniversario corporativo · LESA</h3>
+                  <p>Madera, aluminio y volumen 3D con la marca del cliente.</p>
+                </div>
+                <span class="work-tag">ESTÁNDAR</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="estandar">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/campobase-escalada.webp"
+              data-work-title="Campobase Escalada · Campeonato CyL"
+              data-work-level="CLÁSICO · ESTÁNDAR"
+              data-work-desc="Serie de podios para campeonato oficial de escalada en bloque y dificultad, integrando madera cortada al ángulo, aluminio cepillado y figuras 3D de presas de escalada."
+              data-work-specs="Madera fresada · Aluminio grabado · Figura 3D en color"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/campobase-escalada-640.webp 640w, assets/img/trophies/campobase-escalada.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/campobase-escalada.jpg" alt="Trofeos Campobase Escalada Campeonato de Castilla y León" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Campeonato deportivo · Campobase</h3>
+                  <p>Madera, aluminio y figura 3D escultórica.</p>
+                </div>
+                <span class="work-tag">ESTÁNDAR</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="estandar">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/finsa-toledo.webp"
+              data-work-title="Grupo FINSA · Convención Toledo 2026"
+              data-work-level="CLÁSICO · ESTÁNDAR"
+              data-work-desc="Galardón corporativo diseñado alrededor del isotipo circular de Grupo FINSA combinando madera técnica, bisel lacado y grabado de alta precisión."
+              data-work-specs="Madera seleccionada · Acabado técnico bicolor · Grabado láser"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/finsa-toledo-640.webp 640w, assets/img/trophies/finsa-toledo.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/finsa-toledo.jpg" alt="Trofeo corporativo Convención Grupo FINSA Toledo 2026" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Convención corporativa · FINSA</h3>
+                  <p>Madera noble y geometría de marca en relieve.</p>
+                </div>
+                <span class="work-tag">ESTÁNDAR</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="estandar">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/bola10-rfeb.webp"
+              data-work-title="RFEB · 2ª Copa de España Bola 10"
+              data-work-level="CLÁSICO · ESTÁNDAR"
+              data-work-desc="Monolito vertical de competición federativa con bola 10 en impacto tridimensional, base en madera natural y frontal técnico impreso en UV."
+              data-work-specs="Impresión 3D · Madera natural · Frontal UV de alta definición"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/bola10-rfeb-640.webp 640w, assets/img/trophies/bola10-rfeb.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/bola10-rfeb.jpg" alt="Trofeo 2ª Copa de España Absoluta RFEB Bola 10" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Copa de España RFEB · Bola 10</h3>
+                  <p>Monolito en madera con impacto 3D e impresión UV.</p>
+                </div>
+                <span class="work-tag">ESTÁNDAR</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="work-card" data-category="light">
+            <button
+              type="button"
+              class="work-card__trigger"
+              data-work-img="assets/img/trophies/pool-campeon.webp"
+              data-work-title="Copa de España Pool · Edición Campeón"
+              data-work-level="NIVEL II · LIGHT"
+              data-work-desc="Detalle del cubo de luz interior con figura dorada de campeón y módulo NFC integrado en el lateral del marco arquitectónico."
+              data-work-specs="Caja de luz LED · Chip NFC lateral · Escultura dorada 3D"
+            >
+              <picture>
+                <source type="image/webp" srcset="assets/img/trophies/pool-campeon-640.webp 640w, assets/img/trophies/pool-campeon.webp 1200w" sizes="(max-width: 768px) 92vw, 31vw">
+                <img src="assets/img/trophies/pool-campeon.jpg" alt="Trofeo Campeón Copa de España Pool en cubo iluminado" width="1200" height="1490" loading="lazy">
+              </picture>
+              <div class="work-card__meta">
+                <div>
+                  <h3>Campeón Absoluto · Pool</h3>
+                  <p>Caja de luz escultórica con NFC integrado.</p>
+                </div>
+                <span class="work-tag work-tag--accent">LIGHT</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         07 · DEL BOCETO AL EVENTO, PARA QUIÉN & FAQ (WARM LIMESTONE)
+    ================================================================ -->
+    <section id="proceso" class="section section--light process-section" data-theme="light">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-eyebrow">07 — PROCESO LLAVE EN MANO</span>
+          <h2 class="display-serif">
+            Del boceto al evento, <em>nos ocupamos de todo.</em>
+          </h2>
+        </div>
+
+        <!-- 5-Step Architectural Process (Dossier Page 08) -->
+        <ol class="process-steps reveal-up">
+          <li class="process-step">
+            <span class="process-step__num">01</span>
+            <h3>Briefing</h3>
+            <p>Analizamos tu evento, tu marca, el formato de gala y el nivel de conexión ideal.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">02</span>
+            <h3>Boceto y 3D</h3>
+            <p>Recibes el modelado y render fotorrealista exacto antes de fabricar una sola pieza.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">03</span>
+            <h3>Fabricación</h3>
+            <p>Producción propia zero-waste: PLA biodegradable, maderas nobles, aluminio, UV y electrónica.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">04</span>
+            <h3>Plataforma</h3>
+            <p>Preparamos tu espacio en iAwards Live con categorías, candidatos y chips NFC enlazados.</p>
+          </li>
+          <li class="process-step is-highlight">
+            <span class="process-step__num">05</span>
+            <h3><em>Evento</em></h3>
+            <p>Te acompañamos en las pruebas y en el directo para que cada entrega salga impecable.</p>
+          </li>
+        </ol>
+
+        <!-- 4 Verticals: Para Quién (Dossier Page 10) -->
+        <div class="audiences-block reveal-up">
+          <div class="section-header">
+            <span class="mono-eyebrow">08 — PARA QUIÉN</span>
+            <h2 class="display-serif">
+              Para quien quiere que su evento <em>se recuerde.</em>
+            </h2>
+          </div>
+
+          <div class="audiences-grid">
+            <article class="audience-card">
+              <span class="audience-card__letter">A</span>
+              <h3>Agencias de eventos</h3>
+              <p>Un momento escénico diferencial y medible que eleva cualquier gala para tus clientes.</p>
+            </article>
+            <article class="audience-card">
+              <span class="audience-card__letter">B</span>
+              <h3>Empresas</h3>
+              <p>Convenciones anuales, hitos de aniversario y premios internos al talento del equipo.</p>
+            </article>
+            <article class="audience-card">
+              <span class="audience-card__letter">C</span>
+              <h3>Premios sectoriales</h3>
+              <p>Asociaciones, medios, congresos y ecosistemas de innovación con visibilidad para sponsors.</p>
+            </article>
+            <article class="audience-card">
+              <span class="audience-card__letter">D</span>
+              <h3>Deporte y competiciones</h3>
+              <p>Campeonatos, ligas federativas y torneos con resultados oficiales y cápsula histórica.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Exclusive Native HTML FAQ Accordion -->
+        <div class="faq-block reveal-up">
+          <div class="faq-block__left">
+            <span class="mono-eyebrow">PREGUNTAS FRECUENTES</span>
+            <h3 class="display-serif">Respuestas <em>claras</em> antes de empezar.</h3>
+            <p>Resolvemos las dudas técnicas habituales de agencias, productoras y direcciones de marketing.</p>
+          </div>
+
+          <div class="faq-list">
+            <details name="iawards-faq" open>
+              <summary>¿Qué pasa si falla el WiFi del recinto durante la gala?</summary>
+              <p>Nada: nuestros trofeos Light y Pro Screen se comunican mediante <strong>radio directa dedicada</strong>, con cero dependencia del WiFi del local. La orden desde la mesa de control llega al instante incluso en auditorios saturados con miles de teléfonos.</p>
+            </details>
+            <details name="iawards-faq">
+              <summary>¿El ganador necesita instalar una app para usar el chip NFC?</summary>
+              <p>No. El chip NFC pasivo funciona sin baterías y sin descargar ninguna app. Al acercar cualquier iPhone o Android moderno a la base, se abre al instante la ficha oficial del ganador, el vídeo de la entrega, el muro de felicitaciones y el espacio de patrocinadores.</p>
+            </details>
+            <details name="iawards-faq">
+              <summary>¿Con cuánta antelación debemos encargar los trofeos?</summary>
+              <p>El plazo habitual de diseño, render 3D, fabricación y configuración en plataforma es de <strong>2 a 4 semanas</strong> según el nivel de tecnología y volumen. Si tienes una fecha ajustada, consúltanos para valorar producción prioritaria.</p>
+            </details>
+            <details name="iawards-faq">
+              <summary>¿Existen pedidos mínimos o fabricáis desde una sola unidad?</summary>
+              <p>Fabricamos bajo demanda <strong>desde 1 unidad</strong> para premios únicos de alto impacto, y escalamos a series completas para galas con decenas de categorías, manteniendo el control centralizado en iAwards Live.</p>
+            </details>
+            <details name="iawards-faq">
+              <summary>¿Qué materiales utilizáis en la fabricación?</summary>
+              <p>Combinamos producción digital zero-waste en biomateriales (PLA biodegradable), maderas seleccionadas como haya vaporizada, aluminio cepillado, corte y grabado láser e impresión UV de alta precisión.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         08 · MONUMENTAL VERO-STYLE STATEMENT BAND WITH 3D ROTATING CORE
+    ================================================================ -->
+    <section class="monument-section" data-theme="light" aria-label="Manifiesto visual iAwards">
+      <div class="monument-inner">
+        <p class="monument-line">UN TROFEO</p>
+        <div class="monument-split-row">
+          <span class="monument-line">QUE SE VIVE</span>
+          <div class="monument-core" id="monument-core" aria-hidden="true">
+            <div class="core-coin">
+              <div class="core-coin__face core-coin__face--front">
+                <span>((•))</span>
+                <small>LIVE</small>
+              </div>
+              <div class="core-coin__face core-coin__face--back">
+                <span>iA</span>
+                <small>2026</small>
+              </div>
+            </div>
+          </div>
+          <span class="monument-line">NO QUE</span>
+        </div>
+        <p class="monument-line monument-line--accent"><em>SE GUARDA.</em></p>
+
+        <button type="button" class="monument-pause-btn" id="coin-toggle-btn">
+          Pausar rotación
+        </button>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         09 · CONVERSION & SOLICITUD DE DEMO EN VIVO (VERMILION + OBSIDIAN)
+    ================================================================ -->
+    <section id="demo" class="section section--dark demo-section" data-theme="dark">
+      <div class="container">
+        <div class="demo-grid">
+          <!-- Left Vermilion Callout (Dossier Page 10) -->
+          <div class="demo-callout reveal-up">
+            <div>
+              <span class="mono-eyebrow mono-eyebrow--ink">SIGUIENTE PASO · DEMO EN VIVO</span>
+              <h2 class="display-serif">
+                Hablemos de tu próximo <em>evento.</em>
+              </h2>
+              <p class="demo-callout__lead">
+                Te enseñamos una demo real en directo por videollamada o presencial: los trofeos físicos, la mesa de control de <strong>iAwards Live</strong> y la experiencia NFC funcionando.
+              </p>
+            </div>
+
+            <div class="demo-channels">
+              <div class="demo-channel">
+                <span class="demo-channel__label">EMAIL DIRECTO</span>
+                <div class="demo-channel__row">
+                  <a href="mailto:creamos@iawards.es" class="demo-channel__value">creamos@iawards.es</a>
+                  <button type="button" class="copy-pill" id="copy-email-btn" data-copy="creamos@iawards.es">Copiar</button>
+                </div>
+              </div>
+              <div class="demo-channel">
+                <span class="demo-channel__label">TELÉFONO</span>
+                <a href="tel:+34690639712" class="demo-channel__value">690 639 712</a>
+              </div>
+              <div class="demo-channel">
+                <span class="demo-channel__label">RESPUESTA RÁPIDA</span>
+                <a href="https://wa.me/34690639712?text=Hola%20iAwards%2C%20quiero%20solicitar%20una%20demo%20en%20vivo%20de%20trofeos%20conectados." target="_blank" rel="noopener noreferrer" class="btn btn--ink">
+                  <span>Abrir WhatsApp Directo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Modern Accessible Form -->
+          <div class="demo-form-wrap reveal-up">
+            <form id="demo-form" class="demo-form" action="mailto:creamos@iawards.es" method="POST" novalidate aria-labelledby="demo-form-title">
+              <h3 id="demo-form-title" class="demo-form__title">Solicita tu demo personalizada</h3>
+              <p class="demo-form__sub">Cuéntanos lo esencial y preparamos una propuesta a medida para tu gala.</p>
+
+              <!-- Honeypot spam protection -->
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="website-hp">No rellenar</label>
+                <input type="text" id="website-hp" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <!-- Radio Group (2-5 options -> visible radios per Modern Web Guidance!) -->
+              <fieldset class="level-fieldset">
+                <legend>Nivel de trofeo que te interesa <span aria-hidden="true">*</span></legend>
+                <div class="radio-grid">
+                  <label class="radio-tile">
+                    <input type="radio" name="nivel" value="Estándar" required>
+                    <span class="radio-tile__box">
+                      <strong>Estándar</strong>
+                      <small>Sin electrónica</small>
+                    </span>
+                  </label>
+                  <label class="radio-tile">
+                    <input type="radio" name="nivel" value="Connect">
+                    <span class="radio-tile__box">
+                      <strong>Connect</strong>
+                      <small>Chip NFC + Live</small>
+                    </span>
+                  </label>
+                  <label class="radio-tile">
+                    <input type="radio" name="nivel" value="Light" checked>
+                    <span class="radio-tile__box">
+                      <strong>Light</strong>
+                      <small>Luz LED + NFC</small>
+                    </span>
+                  </label>
+                  <label class="radio-tile">
+                    <input type="radio" name="nivel" value="Pro Screen">
+                    <span class="radio-tile__box">
+                      <strong>Pro Screen</strong>
+                      <small>Pantalla + LED</small>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-name">Nombre y empresa <span aria-hidden="true">*</span></label>
+                  <input type="text" id="f-name" name="nombre" autocomplete="name" enterkeyhint="next" required placeholder="Ej: Laura Méndez · Agencia X" aria-describedby="err-name">
+                  <span class="field-error" id="err-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="f-email">Email profesional <span aria-hidden="true">*</span></label>
+                  <input type="email" id="f-email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required placeholder="laura@empresa.es" aria-describedby="err-email">
+                  <span class="field-error" id="err-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-event">Nombre o tipo de evento <span aria-hidden="true">*</span></label>
+                  <input type="text" id="f-event" name="evento" enterkeyhint="next" required placeholder="Ej: Gala Premios Innovación 2026" aria-describedby="err-event">
+                  <span class="field-error" id="err-event" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="f-units">Unidades aproximadas</label>
+                  <input type="text" id="f-units" name="unidades" inputmode="numeric" enterkeyhint="next" placeholder="Ej: 12 trofeos">
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="f-notes">Fecha prevista y detalles (opcional)</label>
+                <textarea id="f-notes" name="detalles" rows="3" enterkeyhint="done" placeholder="Cuéntanos fecha aproximada, si necesitas pantalla de sala conectada o alguna idea de forma..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--full" id="demo-submit-btn">
+                  <span>SOLICITAR DEMO EN VIVO</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <div class="form-status" id="demo-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       10 · MONUMENTAL VERO-STYLE FOOTER
+  ================================================================ -->
+  <footer class="site-footer" data-theme="dark">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <span class="mono-eyebrow">NAVEGACIÓN</span>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#film">El film</a></li>
+            <li><a href="#plataforma">Plataforma iAwards Live</a></li>
+            <li><a href="#niveles">Los 4 niveles</a></li>
+            <li><a href="#galeria">Trabajos reales</a></li>
+            <li><a href="#proceso">Proceso y FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <span class="mono-eyebrow">ECOSISTEMA</span>
+          <ul class="footer-links">
+            <li><a href="#niveles">Clásico · Estándar</a></li>
+            <li><a href="#niveles">Nivel I · Connect (NFC)</a></li>
+            <li><a href="#niveles">Nivel II · Light (LED + Radio)</a></li>
+            <li><a href="#pro-screen">Nivel III · Pro Screen</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--right">
+          <span class="mono-eyebrow">ESTUDIO Y DEMO</span>
+          <a href="mailto:creamos@iawards.es" class="footer-contact-big">creamos@iawards.es</a>
+          <a href="tel:+34690639712" class="footer-contact-big">690 639 712</a>
+          <a href="https://wa.me/34690639712" target="_blank" rel="noopener noreferrer" class="footer-ext">WhatsApp Directo ↗</a>
+        </div>
+      </div>
+
+      <!-- Edge-to-edge monumental wordmark (Vero Studio signature!) -->
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <div class="footer-wordmark">IAWARDS</div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>IAWARDS BY ARTESALASER · © 2026 IAWARDS.ES</span>
+        <div class="footer-legal">
+          <button type="button" class="text-link-btn" data-open-dialog="privacy-dialog">Política de Privacidad y Cookies</button>
+          <button type="button" class="text-link-btn" data-open-dialog="legal-dialog">Aviso Legal</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       NATIVE MODALS (<dialog closedby="any">)
+  ================================================================ -->
+  <!-- 1. GALLERY LIGHTBOX MODAL -->
+  <dialog id="lightbox-dialog" class="modal-dialog modal-dialog--lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
+      <button type="button" class="icon-close-btn lightbox-close" data-close-dialog aria-label="Cerrar vista ampliada" autofocus>✕</button>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" width="1200" height="1490">
+      </div>
+      <div class="lightbox-info">
+        <span class="mono-eyebrow text-accent" id="lightbox-level"></span>
+        <h2 id="lightbox-title" class="display-serif"></h2>
+        <p id="lightbox-desc"></p>
+        <div class="lightbox-specs" id="lightbox-specs"></div>
+        <button type="button" class="btn btn--primary" id="lightbox-cta">
+          <span>Quiero un trofeo así para mi evento</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3. PRIVACY & COOKIES MODAL -->
+  <dialog id="privacy-dialog" class="modal-dialog modal-dialog--legal" closedby="any" aria-labelledby="privacy-title">
+    <div class="legal-modal">
+      <div class="legal-modal__head">
+        <h2 id="privacy-title" class="display-serif">Política de Privacidad y Cookies</h2>
+        <button type="button" class="icon-close-btn" data-close-dialog aria-label="Cerrar" autofocus>✕</button>
+      </div>
+      <div class="legal-modal__body">
+        <p><strong>Responsable del tratamiento:</strong> iAwards by Artesalaser (<code>iawards.es</code>). Contacto: <a href="mailto:creamos@iawards.es">creamos@iawards.es</a> · Teléfono: 690 639 712.</p>
+        <p><strong>Finalidad:</strong> Atender solicitudes de demostración, presupuestos y consultas comerciales relacionadas con trofeos conectados y la plataforma iAwards Live.</p>
+        <p><strong>Legitimación y conservación:</strong> Consentimiento expreso del interesado al enviar su solicitud. Los datos no se ceden a terceros salvo obligación legal y se conservan únicamente el tiempo necesario para gestionar tu petición.</p>
+        <p><strong>Derechos:</strong> Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición escribiendo a <a href="mailto:creamos@iawards.es">creamos@iawards.es</a>.</p>
+        <p><strong>Cookies:</strong> Esta web utiliza únicamente almacenamiento técnico esencial para su correcto funcionamiento y no instala cookies publicitarias de terceros.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 4. LEGAL NOTICE MODAL -->
+  <dialog id="legal-dialog" class="modal-dialog modal-dialog--legal" closedby="any" aria-labelledby="legal-title">
+    <div class="legal-modal">
+      <div class="legal-modal__head">
+        <h2 id="legal-title" class="display-serif">Aviso Legal</h2>
+        <button type="button" class="icon-close-btn" data-close-dialog aria-label="Cerrar" autofocus>✕</button>
+      </div>
+      <div class="legal-modal__body">
+        <p><strong>Titularidad:</strong> Sitio web operado bajo la marca comercial <strong>iAwards by Artesalaser</strong> (<code>https://iawards.es</code>).</p>
+        <p><strong>Propiedad intelectual:</strong> Todos los diseños de trofeos, renders, fotografías, vídeos, marcas y software de la plataforma iAwards Live son propiedad de sus respectivos titulares y quedan protegidos por la normativa vigente.</p>
+        <p><strong>Contacto:</strong> Para cualquier comunicación formal puedes escribir a <a href="mailto:creamos@iawards.es">creamos@iawards.es</a> o llamar al 690 639 712.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="scripts/main.js?v=3"></script>
+</body>
 </html>
