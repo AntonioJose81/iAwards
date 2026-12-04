@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Cápsula Digital · iAwards Connect</title>
+  <meta name="description" content="Experiencia digital NFC de tu trofeo conectado iAwards.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ccircle cx='18' cy='18' r='6' fill='%23FF4D00'/%3E%3Ctext x='14' y='50' font-family='sans-serif' font-weight='800' font-size='30' fill='%23F4F0E8'%3EiA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="capsule.css">
+</head>
+<body>
+  <div class="capsule-shell">
+    <!-- Top Brand Micro-Bar -->
+    <header class="cap-topbar">
+      <a href="../" class="cap-brand" aria-label="Ir a iAwards">
+        <span class="cap-brand__dot" aria-hidden="true"></span>
+        <span>IAWARDS <strong>CONNECT</strong></span>
+      </a>
+      <span class="cap-nfc-pill">((•)) NFC VERIFICADO</span>
+    </header>
+
+    <!-- Main Dynamic Capsule Container -->
+    <main id="capsule-main" class="cap-main" aria-live="polite">
+      <div class="cap-loading" id="capsule-loading">
+        <span class="cap-spinner" aria-hidden="true"></span>
+        <p>Cargando cápsula del trofeo…</p>
+      </div>
+
+      <!-- Not found / Demo chooser fallback -->
+      <section id="capsule-empty" class="cap-card cap-empty" hidden>
+        <span class="cap-eyebrow">IAWARDS CONNECT · CÁPSULAS NFC</span>
+        <h1 class="cap-serif">Trofeo no encontrado.</h1>
+        <p>El identificador indicado no existe todavía. Puedes probar estas dos cápsulas de demostración:</p>
+        <div class="cap-demo-links">
+          <a href="?id=cruzroja-2026" class="cap-btn cap-btn--primary">Demo 1 · Solo Audio IA (Cruz Roja)</a>
+          <a href="?id=waykup-2026" class="cap-btn cap-btn--outline">Demo 2 · Audio + YouTube + Galería (WAYKUP)</a>
+        </div>
+      </section>
+
+      <!-- Active Capsule Content -->
+      <article id="capsule-content" class="cap-article" hidden>
+        <!-- 1. Hero Trophy Header -->
+        <section class="cap-hero">
+          <div class="cap-hero__media" id="cap-cover-wrap" hidden>
+            <img id="cap-cover-img" src="" alt="" width="1200" height="1490" fetchpriority="high">
+            <div class="cap-hero__gradient" aria-hidden="true"></div>
+          </div>
+
+          <div class="cap-hero__body">
+            <span class="cap-eyebrow" id="cap-edition"></span>
+            <p class="cap-event" id="cap-event"></p>
+            <h1 class="cap-winner" id="cap-winner"></h1>
+            <p class="cap-category" id="cap-category"></p>
+            <div class="cap-seal">
+              <span class="cap-seal__check" aria-hidden="true">✓</span>
+              <span id="cap-seal-id">EDICIÓN VERIFICADA</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Audio IA Player Module -->
+        <section id="mod-audio" class="cap-card cap-audio" hidden aria-labelledby="audio-heading">
+          <div class="cap-card__head">
+            <span class="cap-eyebrow">MENSAJE EN AUDIO · VOZ OFICIAL</span>
+            <span class="cap-mono-meta" id="audio-time">00:00 / 00:00</span>
+          </div>
+
+          <h2 id="audio-heading" class="cap-card__title"></h2>
+          <p class="cap-card__sub" id="audio-subtitle"></p>
+
+          <div class="audio-deck">
+            <button type="button" id="audio-play-btn" class="audio-play-btn" aria-label="Reproducir audio">
+              <span id="audio-play-icon" aria-hidden="true">▶</span>
+            </button>
+
+            <div class="audio-deck__middle">
+              <div class="audio-bars" id="audio-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <label for="audio-seek" class="visually-hidden">Progreso del audio</label>
+              <input type="range" id="audio-seek" class="audio-seek" min="0" max="100" value="0" step="0.1">
+            </div>
+          </div>
+
+          <audio id="audio-el" preload="metadata"></audio>
+
+          <details id="audio-transcript-wrap" class="cap-transcript" hidden>
+            <summary>Leer transcripción del mensaje</summary>
+            <p id="audio-transcript"></p>
+          </details>
+        </section>
+
+        <!-- 3. Editorial Message / Jury Verdict -->
+        <section id="mod-message" class="cap-card cap-quote" hidden>
+          <span class="cap-eyebrow">VEREDICTO Y RECUERDO</span>
+          <blockquote id="cap-message-text"></blockquote>
+        </section>
+
+        <!-- 4. YouTube Video Module -->
+        <section id="mod-youtube" class="cap-card cap-video" hidden aria-labelledby="video-heading">
+          <span class="cap-eyebrow">VÍDEO DEL EVENTO</span>
+          <h2 id="video-heading" class="cap-card__title"></h2>
+          <div class="yt-frame" id="yt-frame"></div>
+        </section>
+
+        <!-- 5. Photo Gallery Module -->
+        <section id="mod-gallery" class="cap-card cap-gallery" hidden aria-labelledby="gallery-heading">
+          <div class="cap-card__head">
+            <span class="cap-eyebrow">GALERÍA DEL PREMIO</span>
+            <span class="cap-mono-meta" id="gallery-count"></span>
+          </div>
+          <h2 id="gallery-heading" class="cap-card__title">Recuerdos en imágenes</h2>
+          <div class="cap-gallery__grid" id="gallery-grid"></div>
+        </section>
+
+        <!-- 6. Sponsors Module -->
+        <section id="mod-sponsors" class="cap-card cap-sponsors" hidden aria-labelledby="sponsors-heading">
+          <span class="cap-eyebrow" id="sponsors-heading">ORGANIZACIÓN Y PATROCINADORES</span>
+          <div class="cap-sponsors__list" id="sponsors-list"></div>
+        </section>
+
+        <!-- 7. Share & Actions -->
+        <section class="cap-actions">
+          <button type="button" id="share-btn" class="cap-btn cap-btn--primary cap-btn--full">
+            <span>Compartir este premio</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+          <span id="share-feedback" class="cap-share-msg" role="status" aria-live="polite"></span>
+        </section>
+      </article>
+    </main>
+
+    <!-- Demo Switcher Footer (helpful for testing + subtle brand credit) -->
+    <footer class="cap-footer">
+      <div class="cap-footer__demos">
+        <span class="cap-eyebrow">PROBAR EJEMPLOS</span>
+        <div class="cap-footer__pills">
+          <a href="?id=cruzroja-2026" class="cap-mini-pill">Solo Audio IA</a>
+          <a href="?id=waykup-2026" class="cap-mini-pill">Audio + YouTube + Fotos</a>
+          <a href="generador.html" class="cap-mini-pill cap-mini-pill--accent">Generador Taller ↗</a>
+        </div>
+      </div>
+      <a href="../" class="cap-powered">
+        Impulsado por <strong>iAwards</strong> · Trofeos Conectados
+      </a>
+    </footer>
+  </div>
+
+  <!-- Native Lightbox Dialog for Gallery -->
+  <dialog id="cap-lightbox" class="cap-lightbox" closedby="any" aria-labelledby="cap-lb-caption">
+    <div class="cap-lightbox__inner">
+      <div class="cap-lightbox__bar">
+        <span class="cap-mono-meta" id="cap-lb-counter">1 / 1</span>
+        <div class="cap-lightbox__controls">
+          <a id="cap-lb-download" href="#" download class="cap-icon-btn" aria-label="Descargar imagen">↓</a>
+          <button type="button" id="cap-lb-close" class="cap-icon-btn" aria-label="Cerrar visor" autofocus>✕</button>
+        </div>
+      </div>
+      <img id="cap-lb-img" src="" alt="">
+      <p id="cap-lb-caption" class="cap-lightbox__caption"></p>
+    </div>
+  </dialog>
+
+  <script type="module" src="capsule.js"></script>
+</body>
+</html>
