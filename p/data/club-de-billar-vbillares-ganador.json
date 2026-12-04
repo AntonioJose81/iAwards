@@ -1,0 +1,15 @@
+{
+  "id": "club-de-billar-vbillares-ganador",
+  "event": "Club de Billar VBillares",
+  "edition": "EDICIÓN 2026 · SELLO VERIFICADO",
+  "winner": "Ganador",
+  "category": "Billar",
+  "accentColor": "#ff4d00",
+  "coverImage": "./media/club-de-billar-vbillares-ganador/portada.webp",
+  "coverAlt": "Trofeo Ganador — Club de Billar VBillares",
+  "audio": {
+    "src": "./media/club-de-billar-vbillares-ganador/audio.mp3",
+    "title": "Escucha como habla tu trofeo",
+    "subtitle": "Club de Billar VBillares"
+  }
+}
