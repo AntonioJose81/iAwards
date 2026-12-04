@@ -1,0 +1,46 @@
+{
+  "id": "waykup-2026",
+  "event": "WAYKUP · Murcia Startup Region",
+  "edition": "EDICIÓN 2026 · FASE GROWTH",
+  "winner": "Startup Más Invertible",
+  "category": "Galardón Conectado · Fase Growth",
+  "accentColor": "#FF4D00",
+  "coverImage": "../assets/img/trophies/waykup-light.webp",
+  "coverAlt": "Trofeo conectado WAYKUP Murcia Startup Region con luz LED y NFC",
+  "message": "«El jurado reconoce el potencial de crecimiento internacional, la solidez del equipo fundador y la capacidad de atraer inversión estratégica desde la Región de Murcia.»",
+  "audio": {
+    "src": "./media/waykup-2026/felicitacion.mp3",
+    "title": "Mensaje oficial de la organización",
+    "subtitle": "Audio conmemorativo · WAYKUP Murcia",
+    "transcript": "Felicidades por conquistar el premio a la Startup Más Invertible en Waykup Murcia. El jurado ha destacado vuestra visión, tracción y capacidad para escalar desde la Región de Murcia al mundo. Cada vez que acerques tu móvil a este trofeo podrás revivir este momento."
+  },
+  "youtube": {
+    "videoId": "M7lc1UVf-VE",
+    "title": "Aftermovie y momento de la entrega",
+    "aspect": "16:9"
+  },
+  "gallery": [
+    {
+      "src": "../assets/img/trophies/waykup-light.webp",
+      "caption": "Trofeo oficial WAYKUP · Nivel II Light con LED RGBW y chip NFC"
+    },
+    {
+      "src": "../assets/img/platform/pantalla-sala.webp",
+      "caption": "Pantalla gigante de sala sincronizada con iAwards Live"
+    },
+    {
+      "src": "../assets/img/trophies/pro-screen-torsion.webp",
+      "caption": "Evolución Pro Screen · Pantalla circular 2.1\" e impresión 3D"
+    },
+    {
+      "src": "../assets/img/trophies/cruz-roja-connect.webp",
+      "caption": "Serie Connect · Chip NFC integrado sin baterías ni apps"
+    }
+  ],
+  "sponsors": [
+    { "name": "WAYKUP Murcia", "url": "https://iawards.es/" },
+    { "name": "Región de Murcia", "url": "https://iawards.es/" },
+    { "name": "INFO Murcia", "url": "https://iawards.es/" },
+    { "name": "CRC", "url": "https://iawards.es/" }
+  ]
+}

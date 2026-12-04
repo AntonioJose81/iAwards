@@ -1,0 +1,21 @@
+{
+  "id": "cruzroja-2026",
+  "event": "Premios Humanidad Zamora",
+  "edition": "EDICIÓN 2025 · SELLO VERIFICADO",
+  "winner": "Voluntariado de Emergencias",
+  "category": "Premio a la Labor Humanitaria",
+  "accentColor": "#E11D48",
+  "coverImage": "../assets/img/trophies/cruz-roja-connect.webp",
+  "coverAlt": "Trofeo Cruz Roja Premios Humanidad Zamora con chip NFC integrado",
+  "message": "«Un reconocimiento a quienes están siempre en primera línea, transformando cada intervención en esperanza real para Zamora.»",
+  "audio": {
+    "src": "./media/cruzroja-2026/veredicto.mp3",
+    "title": "Escucha el mensaje oficial del jurado",
+    "subtitle": "Voz oficial · Premios Humanidad Zamora",
+    "transcript": "Enhorabuena al equipo de Voluntariado de Emergencias. Este premio Humanidad Zamora reconoce vuestra entrega constante, vuestra cercanía y el impacto real en cada persona a la que ayudáis. Gracias por hacer de este galardón una historia viva."
+  },
+  "sponsors": [
+    { "name": "Cruz Roja Zamora", "url": "https://www2.cruzroja.es/" },
+    { "name": "iAwards Connect", "url": "https://iawards.es/" }
+  ]
+}
