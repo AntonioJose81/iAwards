@@ -672,7 +672,7 @@ function initDemoForm() {
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = '<span>SOLICITAR DEMO EN VIVO</span><span aria-hidden="true">→</span>';
+        submitBtn.innerHTML = '<span>SOLICITAR INFORMACIÓN</span><span aria-hidden="true">→</span>';
       }
     }
   });
