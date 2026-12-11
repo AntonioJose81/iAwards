@@ -1412,14 +1412,16 @@
 
           <!-- Right Modern Accessible Form -->
           <div class="demo-form-wrap reveal-up">
-            <form id="demo-form" class="demo-form" action="mailto:creamos@iawards.es" method="POST" novalidate aria-labelledby="demo-form-title">
+            <form id="demo-form" class="demo-form" action="https://api.web3forms.com/submit" method="POST" novalidate aria-labelledby="demo-form-title">
+              <input type="hidden" name="access_key" value="aab3a2c6-a012-4fd9-89f5-47b054fa286d">
+              <input type="hidden" name="from_name" value="Web iAwards">
               <h3 id="demo-form-title" class="demo-form__title">Solicita tu demo personalizada</h3>
-              <p class="demo-form__sub">Cuéntanos lo esencial y preparamos una propuesta a medida para tu gala.</p>
+              <p class="demo-form__sub">Cuéntanos lo esencial y te respondemos en menos de 24 h con una propuesta a medida.</p>
 
               <!-- Honeypot spam protection -->
               <div class="visually-hidden" aria-hidden="true">
                 <label for="website-hp">No rellenar</label>
-                <input type="text" id="website-hp" name="website" tabindex="-1" autocomplete="off">
+                <input type="checkbox" id="website-hp" name="botcheck" tabindex="-1" autocomplete="off">
               </div>
 
               <!-- Radio Group (2-5 options -> visible radios per Modern Web Guidance!) -->
@@ -1610,6 +1612,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="scripts/main.js?v=3"></script>
+  <script type="module" src="scripts/main.js?v=5"></script>
 </body>
 </html>

@@ -536,11 +536,11 @@ function initDemoForm() {
     });
   });
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const hp = document.getElementById('website-hp');
-    if (hp && hp.value.trim() !== '') return;
+    if (hp && hp.checked) return;
 
     let firstInvalid = null;
     fields.forEach((f) => {
@@ -553,6 +553,7 @@ function initDemoForm() {
       return;
     }
 
+    const submitBtn = document.getElementById('demo-submit-btn');
     const data = new FormData(form);
     const nivel = String(data.get('nivel') || 'Light');
     const nombre = String(data.get('nombre') || '').trim();
@@ -575,36 +576,104 @@ function initDemoForm() {
       .filter(Boolean)
       .join('\n');
 
+    const waHref = `https://wa.me/34690639712?text=${encodeURIComponent(summary)}`;
     const mailtoHref = `mailto:creamos@iawards.es?subject=${encodeURIComponent(
       `Solicitud Demo iAwards (${nivel}) — ${evento}`
     )}&body=${encodeURIComponent(summary)}`;
-    const waHref = `https://wa.me/34690639712?text=${encodeURIComponent(summary)}`;
 
-    if (statusEl) {
-      statusEl.className = 'form-status is-success';
-      statusEl.innerHTML = '';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'ENVIANDO SOLICITUD…';
+    }
 
-      const p = document.createElement('p');
-      p.style.margin = '0';
-      p.textContent = `¡Perfecto, ${nombre}! Hemos preparado tu solicitud para trofeos ${nivel} (${evento}). Elige cómo prefieres enviarla ahora mismo:`;
+    try {
+      const payload = {
+        access_key: String(data.get('access_key') || 'aab3a2c6-a012-4fd9-89f5-47b054fa286d'),
+        from_name: 'Web iAwards',
+        subject: `[Lead iAwards] ${nivel} — ${evento}`,
+        replyto: email,
+        Nombre_y_Empresa: nombre,
+        Email: email,
+        Nivel_Trofeo: nivel,
+        Evento: evento,
+        Unidades: unidades,
+        Detalles: detalles || 'Sin comentarios adicionales',
+      };
 
-      const links = document.createElement('div');
-      links.className = 'form-status__links';
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const result = await res.json();
 
-      const waLink = document.createElement('a');
-      waLink.href = waHref;
-      waLink.target = '_blank';
-      waLink.rel = 'noopener noreferrer';
-      waLink.className = 'btn btn--primary btn--sm';
-      waLink.textContent = 'Enviar por WhatsApp Directo ↗';
+      if (!res.ok || !result.success) {
+        throw new Error(result.message || 'No se pudo enviar el formulario');
+      }
 
-      const mailLink = document.createElement('a');
-      mailLink.href = mailtoHref;
-      mailLink.className = 'btn btn--outline btn--sm';
-      mailLink.textContent = 'Abrir en mi correo (creamos@iawards.es)';
+      // Optional ad conversion tracking hooks (Google Tag Manager / Meta Pixel)
+      if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push({ event: 'iawards_lead_submit', nivel });
+      }
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Lead', { content_name: nivel });
+      }
 
-      links.append(waLink, mailLink);
-      statusEl.append(p, links);
+      form.reset();
+
+      if (statusEl) {
+        statusEl.className = 'form-status is-success';
+        statusEl.innerHTML = '';
+
+        const p = document.createElement('p');
+        p.style.margin = '0';
+        p.textContent = `¡Solicitud recibida, ${nombre}! Ya nos ha llegado a creamos@iawards.es y te responderemos muy pronto a ${email}. Si lo prefieres, también puedes escribirnos al instante por WhatsApp:`;
+
+        const links = document.createElement('div');
+        links.className = 'form-status__links';
+
+        const waLink = document.createElement('a');
+        waLink.href = waHref;
+        waLink.target = '_blank';
+        waLink.rel = 'noopener noreferrer';
+        waLink.className = 'btn btn--outline btn--sm';
+        waLink.textContent = 'Hablar ahora por WhatsApp ↗';
+
+        links.append(waLink);
+        statusEl.append(p, links);
+      }
+    } catch {
+      if (statusEl) {
+        statusEl.className = 'form-status is-success';
+        statusEl.innerHTML = '';
+
+        const p = document.createElement('p');
+        p.style.margin = '0';
+        p.textContent = `No pudimos conectar con el servidor de correo en este momento. Puedes enviarnos tu solicitud al instante por WhatsApp o desde tu correo:`;
+
+        const links = document.createElement('div');
+        links.className = 'form-status__links';
+
+        const waLink = document.createElement('a');
+        waLink.href = waHref;
+        waLink.target = '_blank';
+        waLink.rel = 'noopener noreferrer';
+        waLink.className = 'btn btn--primary btn--sm';
+        waLink.textContent = 'Enviar por WhatsApp Directo ↗';
+
+        const mailLink = document.createElement('a');
+        mailLink.href = mailtoHref;
+        mailLink.className = 'btn btn--outline btn--sm';
+        mailLink.textContent = 'Abrir en mi correo (creamos@iawards.es)';
+
+        links.append(waLink, mailLink);
+        statusEl.append(p, links);
+      }
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>SOLICITAR DEMO EN VIVO</span><span aria-hidden="true">→</span>';
+      }
     }
   });
 }
